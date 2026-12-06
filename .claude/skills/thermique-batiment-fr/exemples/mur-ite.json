@@ -1,0 +1,11 @@
+{
+  "nom": "Exemple - Mur béton + ITE (valeurs illustratives, à remplacer par les données du projet)",
+  "flux": "horizontal",
+  "conditions": {"theta_i": 20, "phi_i": 0.5, "theta_e": -5, "phi_e": 0.9},
+  "couches": [
+    {"nom": "Enduit plâtre", "e": 0.013, "lambda": 0.25, "mu": 10},
+    {"nom": "Béton armé", "e": 0.18, "lambda": 2.0, "mu": 80},
+    {"nom": "Isolant PSE", "e": 0.16, "lambda": 0.032, "mu": 60},
+    {"nom": "Enduit mince", "e": 0.006, "lambda": 0.70, "mu": 25}
+  ]
+}

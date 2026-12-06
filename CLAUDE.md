@@ -48,10 +48,16 @@ les documents de suivi de chantier, des modèles et des scripts qui les produise
 
 Bibliothèques installées automatiquement en session cloud (voir
 `requirements.txt` et `.claude/hooks/session-start.sh`) :
-`pandas`, `numpy`, `openpyxl` (Excel), `python-docx` (Word), `reportlab` (PDF).
+`pandas`, `numpy`, `matplotlib` (graphiques), `openpyxl` (Excel), `python-docx` (Word), `reportlab` (PDF).
 
 ## Confidentialité et Git
 
 - Ne pas committer de données personnelles (acquéreurs, coordonnées privées),
   de RIB ni de secrets.
 - Messages de commit courts, en français.
+
+## Skills du projet
+
+- `find-skills` : rechercher et installer des skills publics (skills.sh).
+- `thermique-batiment-fr` : U de paroi, Glaser, ponts thermiques, contrôle
+  RE2020 / RT existant, VISA et suivi de chantier thermique.

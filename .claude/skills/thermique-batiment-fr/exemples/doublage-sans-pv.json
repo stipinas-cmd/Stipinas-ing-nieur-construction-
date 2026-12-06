@@ -1,0 +1,10 @@
+{
+  "nom": "Exemple - Mur béton + doublage laine minérale SANS pare-vapeur (valeurs illustratives)",
+  "flux": "horizontal",
+  "conditions": {"theta_i": 20, "phi_i": 0.5, "theta_e": -5, "phi_e": 0.9},
+  "couches": [
+    {"nom": "Plaque de plâtre", "e": 0.013, "lambda": 0.25, "mu": 10},
+    {"nom": "Laine minérale", "e": 0.12, "lambda": 0.035, "mu": 1},
+    {"nom": "Béton armé", "e": 0.18, "lambda": 2.0, "mu": 80}
+  ]
+}
