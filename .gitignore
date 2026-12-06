@@ -1,0 +1,15 @@
+# Claude Code – réglages personnels
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Système
+.DS_Store
+Thumbs.db
