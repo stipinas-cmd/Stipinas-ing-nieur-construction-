@@ -2,29 +2,56 @@
 
 Ce fichier guide Claude Code lorsqu'il travaille dans ce dépôt.
 
-## Contexte du projet
+## Contexte
 
-Dépôt de travail d'un ingénieur en construction (BTP) : notes techniques,
-calculs, documents de chantier, scripts d'automatisation et modèles de documents.
+Dépôt de travail d'un ingénieur en **maîtrise d'œuvre** (MOE, missions loi MOP :
+DET, OPC, AOR et, selon les opérations, VISA et EXE). Il contient
+les documents de suivi de chantier, des modèles et des scripts qui les produisent.
 
-## Langue et conventions
+## Langue et style
 
-- Répondre et rédiger en **français**.
-- Unités SI (m, kN, MPa, kN/m²…), séparateur décimal virgule dans les documents
-  livrés, point dans le code.
-- Citer les références normatives quand elles s'appliquent (Eurocodes, DTU,
-  NF, CCAG Travaux) et signaler toute hypothèse de calcul.
-- Ne jamais inventer une référence normative ou une valeur de résistance :
-  indiquer clairement ce qui reste à vérifier.
+- Rédiger en **français**, ton professionnel, factuel et neutre.
+- Les écrits contractuels (OS, courriers, PV) doivent être précis : dates,
+  références de marché, lots, entreprises, délais et montants HT/TTC.
+- Unités SI ; séparateur décimal virgule dans les documents, point dans le code.
+- Montants : `12 345,67 € HT`. Dates : `JJ/MM/AAAA`.
 
-## Organisation suggérée
+## Cadre de référence
 
-- `docs/`     : notes, CR de chantier, courriers, mémoires techniques
-- `calculs/`  : notes de calcul et feuilles de dimensionnement
-- `scripts/`  : outils d'automatisation (Python de préférence)
-- `modeles/`  : gabarits de documents réutilisables
+- CCAG Travaux 2021 (marchés publics) ou NF P 03-001 (marchés privés) :
+  toujours vérifier lequel s'applique avant de citer un article.
+- Pièces du marché : CCAP, CCTP, DPGF/BPU, planning contractuel.
+- DTU et normes NF applicables au lot concerné.
+- **Ne jamais inventer** un article, une référence normative, un délai
+  contractuel ou un montant. Signaler explicitement ce qui reste à vérifier
+  (`[À VÉRIFIER]`).
 
-## Git
+## Documents types
 
-- Messages de commit courts et en français.
-- Ne pas committer de données personnelles de clients ni de fichiers secrets.
+| Document | Points clés |
+|---|---|
+| Compte rendu de chantier | présents/absents/diffusion, avancement par lot, observations numérotées et reconduites, décisions, actions (qui / quoi / quand), prochaine réunion |
+| Ordre de service | objet, fondement contractuel, incidence délai et prix, date d'effet, signatures |
+| Situation de travaux | cumul précédent, avancement par poste, révision, retenue de garantie, avances, pénalités, TVA |
+| PV de réception / réserves | date, réserves par lot et localisation, délai de levée, suivi des levées |
+| DOE | liste des pièces par lot, complétude, relances |
+| Courriers / mises en demeure | référence, rappel des faits, fondement, délai imparti, conséquences |
+
+## Organisation des fichiers
+
+- `chantiers/<operation>/` : un dossier par opération
+  (`cr/`, `os/`, `situations/`, `reserves/`, `doe/`, `courriers/`)
+- `modeles/` : gabarits réutilisables (Word, Excel)
+- `scripts/` : outils Python (génération docx/xlsx/pdf, calculs de situations)
+
+## Outils Python
+
+Bibliothèques installées automatiquement en session cloud (voir
+`requirements.txt` et `.claude/hooks/session-start.sh`) :
+`pandas`, `numpy`, `openpyxl` (Excel), `python-docx` (Word), `reportlab` (PDF).
+
+## Confidentialité et Git
+
+- Ne pas committer de données personnelles (acquéreurs, coordonnées privées),
+  de RIB ni de secrets.
+- Messages de commit courts, en français.

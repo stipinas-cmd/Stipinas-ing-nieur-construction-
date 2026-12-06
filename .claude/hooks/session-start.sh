@@ -1,0 +1,18 @@
+#!/bin/bash
+# Prépare l'environnement Python (calculs + génération Word/Excel/PDF)
+set -euo pipefail
+
+# Uniquement dans les sessions cloud de Claude Code
+if [ "${CLAUDE_CODE_REMOTE:-}" != "true" ]; then
+  exit 0
+fi
+
+cd "${CLAUDE_PROJECT_DIR:-.}"
+
+# Installe seulement si requirements.txt ou ce script ont changé
+pyhashes="$(python3 -I -c 'import sysconfig; print(sysconfig.get_path("purelib"))')/.session-start.sha256"
+if ! sha256sum --check --status "$pyhashes" 2>/dev/null; then
+  rm -f "$pyhashes"
+  python3 -m pip install --quiet -r requirements.txt
+  sha256sum "$PWD/.claude/hooks/session-start.sh" "$PWD/requirements.txt" > "$pyhashes" || rm -f "$pyhashes"
+fi
