@@ -73,3 +73,13 @@ Bibliothèques installées automatiquement en session cloud (voir
   (positionnement, à lancer en premier), `marketing-plan`, `content-strategy`,
   `copywriting`, `copy-editing`, `seo-audit`, `ai-seo`, `social`,
   `public-relations`.
+- Skills Firecrawl (firecrawl/cli, ISC ; licence dans `.claude/skills/_licences/`) :
+  recherche et lecture web via la CLI `firecrawl` (installée par le hook de
+  session). Point d'entrée `firecrawl`, puis `firecrawl-search`, `-scrape`,
+  `-map`, `-crawl`, `-agent`, `-interact`, `-download`, `-monitor`, `-parse`
+  (PDF/DOCX/XLSX locaux), `-alexandria`, `-research-index`, `-developer-index`.
+  Sans compte : recherche, scrape et interact seulement (palier gratuit
+  limité) ; le reste demande `firecrawl login --browser`. Résultats dans
+  `.firecrawl/` (non versionné). Usage MOE : textes officiels (Légifrance,
+  CCAG), fiches produits, avis techniques, DTU publics ; toute source citée
+  dans un écrit contractuel reste à vérifier (`[À VÉRIFIER]`).

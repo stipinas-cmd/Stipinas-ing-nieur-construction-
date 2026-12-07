@@ -16,3 +16,8 @@ if ! sha256sum --check --status "$pyhashes" 2>/dev/null; then
   python3 -m pip install --quiet -r requirements.txt
   sha256sum "$PWD/.claude/hooks/session-start.sh" "$PWD/requirements.txt" > "$pyhashes" || rm -f "$pyhashes"
 fi
+
+# CLI Firecrawl (skills .claude/skills/firecrawl*) : recherche et lecture web
+if ! command -v firecrawl >/dev/null 2>&1; then
+  npm install -g --silent firecrawl-cli@latest || echo "firecrawl-cli : installation impossible" >&2
+fi
