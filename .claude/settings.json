@@ -5,7 +5,9 @@
       "Bash(git diff:*)",
       "Bash(git log:*)",
       "Bash(ls:*)",
-      "Bash(python3:*)"
+      "Bash(python3:*)",
+      "Bash(firecrawl:*)",
+      "Bash(npx firecrawl-cli:*)"
     ],
     "deny": [
       "Read(./.env)",

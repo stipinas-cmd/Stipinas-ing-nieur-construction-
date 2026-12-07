@@ -13,3 +13,6 @@ __pycache__/
 # Système
 .DS_Store
 Thumbs.db
+
+# Firecrawl (résultats de recherche / scraping)
+.firecrawl/
