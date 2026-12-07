@@ -66,3 +66,5 @@ Bibliothèques installées automatiquement en session cloud (voir
   ce fichier priment : dans les écrits contractuels (OS, PV, mises en
   demeure), conserver les formulations juridiques et la voix passive
   d'usage lorsqu'elles sont requises.
+- `skill-creator` (anthropics/skills, Apache 2.0) : créer, modifier et
+  évaluer des skills (tests, benchmark, optimisation de la description).
