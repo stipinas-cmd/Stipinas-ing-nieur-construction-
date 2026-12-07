@@ -68,3 +68,8 @@ Bibliothèques installées automatiquement en session cloud (voir
   d'usage lorsqu'elles sont requises.
 - `skill-creator` (anthropics/skills, Apache 2.0) : créer, modifier et
   évaluer des skills (tests, benchmark, optimisation de la description).
+- Skills marketing (coreyhaines31/marketingskills, MIT ; licence dans
+  `.claude/skills/_licences/`), sélection de 9 skills : `product-marketing`
+  (positionnement, à lancer en premier), `marketing-plan`, `content-strategy`,
+  `copywriting`, `copy-editing`, `seo-audit`, `ai-seo`, `social`,
+  `public-relations`.
