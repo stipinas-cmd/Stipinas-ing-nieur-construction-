@@ -83,3 +83,15 @@ Bibliothèques installées automatiquement en session cloud (voir
   `.firecrawl/` (non versionné). Usage MOE : textes officiels (Légifrance,
   CCAG), fiches produits, avis techniques, DTU publics ; toute source citée
   dans un écrit contractuel reste à vérifier (`[À VÉRIFIER]`).
+
+## Sous-agents du projet
+
+Sélection de 12 sous-agents issus d'Agency Agents (msitarzewski/agency-agents,
+MIT ; licence dans `.claude/skills/_licences/agency-agents-LICENSE`), copiés
+tels quels dans `.claude/agents/` : `Civil Engineer`, `Project Shepherd`,
+`Meeting Notes Specialist`, `Studio Operations`, `Document Generator`,
+`Legal Document Review`, `Operations Manager`, `Language Translator`,
+`Chief of Staff`, `Supply Chain Strategist`, `ESG & Sustainability Officer`,
+`Workflow Architect`. Rédigés en anglais et sans cadre français : leurs
+productions restent soumises aux règles de ce fichier (français, CCAG/NF P
+03-001, DTU, `[À VÉRIFIER]`).
