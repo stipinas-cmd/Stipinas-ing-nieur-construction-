@@ -136,3 +136,17 @@ commande Bash, via `.claude/ecc/scripts/hooks/pre-bash-dispatcher.js`
 Les autres hooks ECC (gateguard, tmux, suivi de session, coûts, etc.) sont
 volontairement désactivés. Pour tout désactiver : supprimer l'entrée
 `PreToolUse` de `.claude/settings.json`.
+
+Règles ECC : 121 fichiers copiés tels quels dans `.claude/rules/ecc/` (même
+commit, même licence ; README d'installation exclu). Les règles par langage
+(`python/`, `typescript/`, etc.) ne se chargent qu'au contact des fichiers du
+langage concerné. Les 10 règles de `common/` se chargent à chaque session.
+
+**Priorité** : en cas de contradiction, ce fichier `CLAUDE.md` prime sur les
+règles ECC. En particulier :
+- messages de commit courts, en français, sans format `feat:`/`fix:` imposé ;
+- les règles ECC (TDD, 80 % de couverture, contrôles de sécurité web,
+  immutabilité…) ne concernent que le code (`scripts/`), jamais les
+  documents de chantier (CR, OS, PV, situations, courriers) ;
+- la couverture de tests est un objectif pour les scripts, pas un préalable
+  bloquant.
