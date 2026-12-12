@@ -122,3 +122,17 @@ logiciel pour la plupart. 13 portent le même nom qu'une commande ECC
 paires prévues par ECC. Certains dépendent d'outils ou de services externes
 non installés ici. Les skills du projet listés plus haut restent prioritaires
 pour le travail de maîtrise d'œuvre.
+
+Hooks ECC : sélection volontairement réduite à 3 contrôles avant chaque
+commande Bash, via `.claude/ecc/scripts/hooks/pre-bash-dispatcher.js`
+(32 fichiers du moteur ECC, même commit, même licence) déclaré dans
+`.claude/settings.json` (`PreToolUse`, matcher `Bash`) :
+- `block-no-verify` : bloque `git commit --no-verify` ;
+- `git-push-reminder` : rappel de relecture avant `git push` (non bloquant) ;
+- `commit-quality` : avant `git commit`, bloque si un secret apparent est
+  détecté dans les fichiers indexés (ou si eslint/pylint, s'ils sont
+  installés, échouent) ; avertit si le message ne suit pas le format
+  Conventional Commits (simple avertissement, messages en français conservés).
+Les autres hooks ECC (gateguard, tmux, suivi de session, coûts, etc.) sont
+volontairement désactivés. Pour tout désactiver : supprimer l'entrée
+`PreToolUse` de `.claude/settings.json`.
