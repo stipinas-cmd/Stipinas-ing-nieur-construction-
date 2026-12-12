@@ -95,3 +95,13 @@ tels quels dans `.claude/agents/` : `Civil Engineer`, `Project Shepherd`,
 `Workflow Architect`. Rédigés en anglais et sans cadre français : leurs
 productions restent soumises aux règles de ce fichier (français, CCAG/NF P
 03-001, DTU, `[À VÉRIFIER]`).
+
+S'y ajoutent les 72 sous-agents d'ECC, Everything Claude Code
+(affaan-m/everything-claude-code, commit `4adeee6`, MIT ; licence dans
+`.claude/skills/_licences/ecc-LICENSE`), copiés tels quels dans
+`.claude/agents/` (noms en minuscules : `planner`, `code-reviewer`,
+`python-reviewer`, `security-reviewer`, `doc-updater`, `docs-lookup`,
+`tdd-guide`, `refactor-cleaner`, `silent-failure-hunter`, `chief-of-staff`,
+`marketing-agent`, `seo-specialist`, etc.). Orientés développement logiciel :
+utiles surtout pour `scripts/`. Mêmes règles de langue et de cadre que
+ci-dessus pour toute production destinée au chantier.
