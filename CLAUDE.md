@@ -105,3 +105,11 @@ S'y ajoutent les 72 sous-agents d'ECC, Everything Claude Code
 `marketing-agent`, `seo-specialist`, etc.). Orientés développement logiciel :
 utiles surtout pour `scripts/`. Mêmes règles de langue et de cadre que
 ci-dessus pour toute production destinée au chantier.
+
+Les 99 commandes slash d'ECC (même commit, même licence) sont copiées telles
+quelles dans `.claude/commands/` (`/plan`, `/python-review`, `/security-scan`,
+`/update-docs`, `/refactor-clean`, etc.). Environ 40 d'entre elles appellent
+des scripts ou skills ECC non installés ici (`scripts/*.js`,
+`${CLAUDE_PLUGIN_ROOT}`) et échoueront sans le plugin ECC complet
+(`/auto-update`, `/instinct-*`, `/sessions`, `/epic-*`, `/skill-health`…).
+`/code-review` d'ECC remplace la commande intégrée du même nom.
