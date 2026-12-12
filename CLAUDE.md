@@ -113,3 +113,12 @@ des scripts ou skills ECC non installés ici (`scripts/*.js`,
 `${CLAUDE_PLUGIN_ROOT}`) et échoueront sans le plugin ECC complet
 (`/auto-update`, `/instinct-*`, `/sessions`, `/epic-*`, `/skill-health`…).
 `/code-review` d'ECC remplace la commande intégrée du même nom.
+
+Les 328 skills d'ECC (même commit, même licence) sont copiés tels quels dans
+`.claude/skills/` (un dossier par skill, avec leurs scripts Python/shell
+éventuels, exécutés uniquement à l'appel du skill). Orientés développement
+logiciel pour la plupart. 13 portent le même nom qu'une commande ECC
+(`ecc-guide`, `plan-canvas`, `security-scan`, `orch-*`, etc.) : ce sont des
+paires prévues par ECC. Certains dépendent d'outils ou de services externes
+non installés ici. Les skills du projet listés plus haut restent prioritaires
+pour le travail de maîtrise d'œuvre.
