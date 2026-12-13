@@ -68,6 +68,12 @@ Bibliothèques installées automatiquement en session cloud (voir
   d'usage lorsqu'elles sont requises.
 - `skill-creator` (anthropics/skills, Apache 2.0) : créer, modifier et
   évaluer des skills (tests, benchmark, optimisation de la description).
+- `jarvis` (UpayanGhosh/claude-jarvis, commit `b67203f`, MIT ; note de licence
+  dans `.claude/skills/_licences/`), copié tel quel : routeur `/jarvis <demande>`
+  qui choisit un skill. Conçu pour GSD, Superpowers et gstack (non installés ici)
+  et pour `~/.claude/skills/` (il ne voit pas les skills du projet). Au premier
+  appel, il propose des installations globales (`npm install -g`, `claude plugin
+  install`) : les refuser en session cloud, le conteneur étant éphémère.
 - Skills marketing (coreyhaines31/marketingskills, MIT ; licence dans
   `.claude/skills/_licences/`), sélection de 9 skills : `product-marketing`
   (positionnement, à lancer en premier), `marketing-plan`, `content-strategy`,
