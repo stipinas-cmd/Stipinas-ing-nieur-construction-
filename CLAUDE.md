@@ -50,6 +50,13 @@ Bibliothèques installées automatiquement en session cloud (voir
 `requirements.txt` et `.claude/hooks/session-start.sh`) :
 `pandas`, `numpy`, `matplotlib` (graphiques), `openpyxl` (Excel), `python-docx` (Word), `reportlab` (PDF).
 
+Scripts disponibles :
+- `scripts/cr_chantier_docx.py` : CR de chantier Word à partir d'un fichier
+  JSON (`python scripts/cr_chantier_docx.py donnees.json -o sortie.docx`).
+  Modèle de données : `scripts/exemples/cr_exemple.json` (données fictives).
+  Toute rubrique vide devient `[À VÉRIFIER]` en rouge ; les dates hors format
+  JJ/MM/AAAA sont signalées.
+
 ## Confidentialité et Git
 
 - Ne pas committer de données personnelles (acquéreurs, coordonnées privées),

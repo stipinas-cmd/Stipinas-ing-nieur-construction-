@@ -1,0 +1,40 @@
+{
+  "_commentaire": "Exemple à données fictives pour scripts/cr_chantier_docx.py. Une rubrique vide ou absente est remplacée par [À VÉRIFIER].",
+  "mention_test": "DOCUMENT DE TEST – données fictives – ne pas diffuser",
+  "operation": "Opération test",
+  "references_marche": "",
+  "numero": 1,
+  "date": "10/12/2026",
+  "redacteur": "",
+  "meteo": "",
+  "participants": [
+    {"role": "01 – Gros œuvre", "entreprise": "Entreprise A", "presence": "Présente", "diffusion": "Oui"},
+    {"role": "02 – Étanchéité", "entreprise": "Entreprise B", "presence": "Absente", "diffusion": "Oui"},
+    {"role": "Maîtrise d'ouvrage", "entreprise": "", "presence": "", "diffusion": "Oui"},
+    {"role": "Maîtrise d'œuvre", "entreprise": "", "presence": "Présente", "diffusion": "Oui"}
+  ],
+  "avancement": [
+    "Lot 01 – Gros œuvre : fondations terminées ; voiles du rez-de-chaussée réalisés à 40 %.",
+    "Lot 02 – Étanchéité : pas d'intervention sur site ; entreprise absente à la réunion.",
+    "Comparaison avec le planning contractuel : [À VÉRIFIER] (planning non fourni)."
+  ],
+  "observations": [
+    {"numero": "01.01", "lot": "02 – Étanchéité", "texte": "Les plans de réservations du lot 02 n'ont pas été transmis. L'entreprise doit les remettre à la maîtrise d'œuvre.", "entreprise": "Entreprise B", "echeance": "", "statut": "Nouveau"},
+    {"numero": "01.02", "lot": "01 – Gros œuvre", "texte": "Nettoyer la zone de stockage.", "entreprise": "Entreprise A [À VÉRIFIER]", "echeance": "", "statut": "Nouveau"}
+  ],
+  "points_en_attente": [],
+  "decisions": [
+    "Le présent compte rendu sera adressé à l'entreprise B, absente, avec une demande de transmission des plans de réservations (obs. 01.01)."
+  ],
+  "actions": [
+    {"qui": "Entreprise B", "quoi": "Transmettre les plans de réservations du lot 02", "quand": ""},
+    {"qui": "Entreprise A [À VÉRIFIER]", "quoi": "Nettoyer la zone de stockage", "quand": ""}
+  ],
+  "prochaine_reunion": {
+    "date": "17/12/2026",
+    "heure": "",
+    "lieu": "",
+    "ordre_du_jour": "suivi des observations 01.01 et 01.02 ; avancement des voiles du RDC ; présence de l'entreprise B."
+  },
+  "mention_finale": "Les observations non contestées par écrit sous [À VÉRIFIER] (délai fixé au CCAP) à réception du présent compte rendu sont réputées acceptées."
+}
