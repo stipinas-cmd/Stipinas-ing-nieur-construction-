@@ -163,7 +163,7 @@ Règles de choix :
 ```bash
 for f in .claude/skills/*/SKILL.md; do
   n=$(basename "$(dirname "$f")")
-  d=$(awk '/^---/{c++; next} c==1 && /^description:/{sub(/^description:[ \t]*[|>]?[ \t]*/,""); if($0!="")print; f=1; next} c==1 && f && /^[ \t]/{print; next} c==1 && f{exit}' "$f" | tr '\n' ' ' | sed 's/  */ /g' | cut -c1-160)
+  d=$(awk '/^---/{c++; next} c==1 && /^description:/{sub(/^description:[ \t]*[|>]?[ \t]*/,""); if(length())print; f=1; next} c==1 && f && /^[ \t]/{print; next} c==1 && f{exit}' "$f" | tr '\n' ' ' | sed 's/  */ /g' | cut -c1-160)
   echo "$n | $d"
 done | grep -i -E "<mots-clés de la demande>" | head -40
 ```
