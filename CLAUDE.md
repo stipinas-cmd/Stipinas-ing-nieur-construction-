@@ -110,6 +110,19 @@ Bibliothèques installées automatiquement en session cloud (voir
   révisables et ramifiables (analyse d'un litige, d'un retard, d'un
   enchaînement de lots). Aucun accès réseau ni fichier ; les étapes ne sont
   pas conservées d'une session à l'autre.
+- `memory` (déclaré dans `.mcp.json`, `@modelcontextprotocol/server-memory`
+  2.2.3) : mémoire durable sous forme de graphe (entités, relations,
+  observations), stockée dans `chantiers/memoire.jsonl`, **versionné**. Pour
+  la conserver d'une session cloud à l'autre, committer ce fichier après
+  chaque session où il a changé. Règles :
+  - **aucune donnée personnelle** : ni acquéreurs, ni coordonnées privées,
+    ni RIB, ni secrets. Désigner les personnes par leur rôle (« conducteur
+    de travaux lot 03 ») et les sociétés par leur raison sociale ;
+  - n'y consigner que des faits sourcés (n° de CR, d'OS, date) ; la mémoire
+    ne remplace pas les pièces du marché ni les documents de `chantiers/`,
+    qui font foi ;
+  - vérifier le contenu (`git diff chantiers/memoire.jsonl`) avant chaque
+    commit.
 
 Playwright pour Python (`playwright==1.63.0` dans `requirements.txt`,
 version alignée sur le Chromium préinstallé du cloud) : captures et PDF de

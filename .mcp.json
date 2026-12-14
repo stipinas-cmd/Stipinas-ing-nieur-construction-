@@ -27,6 +27,17 @@
         "-y",
         "@modelcontextprotocol/server-sequential-thinking@2.2.1"
       ]
+    },
+    "memory": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory@2.2.3"
+      ],
+      "env": {
+        "MEMORY_FILE_PATH": "${CLAUDE_PROJECT_DIR:-.}/chantiers/memoire.jsonl"
+      }
     }
   }
 }
