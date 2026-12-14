@@ -92,6 +92,16 @@ Bibliothèques installées automatiquement en session cloud (voir
   le sous-agent `docs-lookup` (outils `mcp__context7__*`). Une clé API
   facultative relève les quotas (en-tête `CONTEXT7_API_KEY`) : ne jamais la
   committer.
+- `playwright` (déclaré dans `.mcp.json`, lancé par
+  `.claude/mcp/playwright-mcp.sh`, `@playwright/mcp` 0.0.87) : pilotage d'un
+  navigateur sans interface (consultation de portails, captures d'écran,
+  formulaires). En session cloud, réutilise le Chromium préinstallé
+  (`/opt/pw-browsers`). Fichiers produits dans `.playwright-mcp/` (non versionné).
+
+Playwright pour Python (`playwright==1.63.0` dans `requirements.txt`,
+version alignée sur le Chromium préinstallé du cloud) : captures et PDF de
+pages web depuis `scripts/`. En cloud, ne pas lancer `playwright install` ;
+en local, lancer une fois `python -m playwright install chromium`.
 
 ## Sous-agents du projet
 
