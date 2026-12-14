@@ -10,6 +10,15 @@
       "args": [
         "${CLAUDE_PROJECT_DIR:-.}/.claude/mcp/playwright-mcp.sh"
       ]
+    },
+    "everything": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-everything@2.4.1",
+        "stdio"
+      ]
     }
   }
 }
