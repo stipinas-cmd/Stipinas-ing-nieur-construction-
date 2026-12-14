@@ -97,6 +97,13 @@ Bibliothèques installées automatiquement en session cloud (voir
   navigateur sans interface (consultation de portails, captures d'écran,
   formulaires). En session cloud, réutilise le Chromium préinstallé
   (`/opt/pw-browsers`). Fichiers produits dans `.playwright-mcp/` (non versionné).
+- `everything` (déclaré dans `.mcp.json`,
+  `@modelcontextprotocol/server-everything` 2.4.1) : serveur de démonstration
+  officiel du protocole MCP (outils de test : `echo`, `get-sum`,
+  `get-tiny-image`, ressources, prompts, journaux). Sert à tester des clients
+  ou des serveurs MCP, sans usage pour le chantier. Attention : son outil
+  `get-env` affiche les variables d'environnement de la session ; ne pas
+  l'appeler si des secrets y figurent.
 
 Playwright pour Python (`playwright==1.63.0` dans `requirements.txt`,
 version alignée sur le Chromium préinstallé du cloud) : captures et PDF de
