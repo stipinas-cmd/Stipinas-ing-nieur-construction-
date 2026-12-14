@@ -104,6 +104,12 @@ Bibliothèques installées automatiquement en session cloud (voir
   ou des serveurs MCP, sans usage pour le chantier. Attention : son outil
   `get-env` affiche les variables d'environnement de la session ; ne pas
   l'appeler si des secrets y figurent.
+- `sequential-thinking` (déclaré dans `.mcp.json`,
+  `@modelcontextprotocol/server-sequential-thinking` 2.2.1) : outil
+  `sequentialthinking` pour dérouler un raisonnement par étapes numérotées,
+  révisables et ramifiables (analyse d'un litige, d'un retard, d'un
+  enchaînement de lots). Aucun accès réseau ni fichier ; les étapes ne sont
+  pas conservées d'une session à l'autre.
 
 Playwright pour Python (`playwright==1.63.0` dans `requirements.txt`,
 version alignée sur le Chromium préinstallé du cloud) : captures et PDF de
