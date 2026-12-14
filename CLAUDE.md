@@ -84,6 +84,15 @@ Bibliothèques installées automatiquement en session cloud (voir
   CCAG), fiches produits, avis techniques, DTU publics ; toute source citée
   dans un écrit contractuel reste à vérifier (`[À VÉRIFIER]`).
 
+## Serveurs MCP du projet
+
+- `context7` (déclaré dans `.mcp.json`, serveur distant `https://mcp.context7.com/mcp`,
+  sans clé) : documentation à jour des bibliothèques (pandas, openpyxl,
+  python-docx, reportlab…) pour le travail sur `scripts/`. Utilisé aussi par
+  le sous-agent `docs-lookup` (outils `mcp__context7__*`). Une clé API
+  facultative relève les quotas (en-tête `CONTEXT7_API_KEY`) : ne jamais la
+  committer.
+
 ## Sous-agents du projet
 
 Sélection de 12 sous-agents issus d'Agency Agents (msitarzewski/agency-agents,
