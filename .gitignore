@@ -16,3 +16,4 @@ Thumbs.db
 
 # Firecrawl (résultats de recherche / scraping)
 .firecrawl/
+.playwright-mcp/

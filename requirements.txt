@@ -4,3 +4,4 @@ openpyxl
 python-docx
 reportlab
 matplotlib
+playwright==1.63.0
