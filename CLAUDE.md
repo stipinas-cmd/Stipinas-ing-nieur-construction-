@@ -48,7 +48,8 @@ les documents de suivi de chantier, des modèles et des scripts qui les produise
 
 Bibliothèques installées automatiquement en session cloud (voir
 `requirements.txt` et `.claude/hooks/session-start.sh`) :
-`pandas`, `numpy`, `matplotlib` (graphiques), `openpyxl` (Excel), `python-docx` (Word), `reportlab` (PDF).
+`pandas`, `numpy`, `matplotlib` (graphiques), `openpyxl` (Excel), `python-docx` (Word), `reportlab` (PDF),
+`ifcopenshell` (IFC) et `ezdxf` (DXF).
 
 ## Confidentialité et Git
 

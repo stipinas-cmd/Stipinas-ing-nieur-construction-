@@ -200,9 +200,12 @@ d'écran. Si aucun outil n'est disponible, le dire et fournir à la place la
 description géométrique complète et les tableaux.
 
 Dans ce dépôt : scripts Python dans `scripts/`, sorties dans
-`chantiers/<operation>/` ; bibliothèques disponibles listées dans
-`requirements.txt`. Toute bibliothèque absente (IFC, DXF) doit être signalée
-avant usage, et son installation proposée, pas supposée.
+`chantiers/<operation>/` ; bibliothèques listées dans `requirements.txt`,
+dont `ifcopenshell` (IFC) et `ezdxf` (DXF). Avant usage, vérifier qu'elles
+s'importent ; si l'une manque, le signaler. Avec ifcopenshell 0.9, importer
+explicitement les sous-modules de l'API (`import ifcopenshell.api.root`,
+`ifcopenshell.api.project.create_file(...)`). Toute autre bibliothèque
+absente doit être signalée et son installation proposée, pas supposée.
 
 ## 9. Livrables BIM
 
