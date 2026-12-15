@@ -141,6 +141,23 @@ Bibliothèques installées automatiquement en session cloud (voir
   - l'analyse approfondie d'exécutables natifs demande Hopper, Ghidra ou IDA,
     non installés en session cloud. Paquet d'environ 230 Mo téléchargé au
     premier lancement de chaque session cloud.
+- `ruflo` (déclaré dans `.mcp.json`, `ruflo` 3.88.0, projet ruvnet/ruflo,
+  ex-claude-flow, MIT) : orchestration d'agents en essaims, mémoire
+  vectorielle (AgentDB), routage multi-fournisseurs, outils de tests, de
+  documentation et de sécurité (400 outils exposés, testé le 15/12/2026).
+  Installé en **serveur MCP seul** : ne pas
+  lancer `npx ruflo init`, qui écrirait agents et hooks dans `.claude/` et
+  entrerait en conflit avec les hooks ECC. Utile surtout pour `scripts/`.
+  Règles :
+  - sa mémoire vectorielle obéit aux mêmes règles que `memory` : aucune
+    donnée personnelle, faits sourcés seulement ; `memoire.jsonl` reste la
+    mémoire de référence ;
+  - **ne pas utiliser la fédération** (`federation_*`) ni l'envoi de tâches
+    à des machines tierces : aucune pièce de marché ne doit sortir ;
+  - n'activer d'autres fournisseurs LLM (GPT, Gemini…) que sur demande
+    explicite ; aucune clé API dans le dépôt ;
+  - performances annoncées par l'éditeur non vérifiées. Paquet téléchargé au
+    premier lancement de chaque session cloud.
 
 Playwright pour Python (`playwright==1.63.0` dans `requirements.txt`,
 version alignée sur le Chromium préinstallé du cloud) : captures et PDF de
