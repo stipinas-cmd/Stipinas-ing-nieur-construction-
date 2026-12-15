@@ -33,7 +33,7 @@ Répondre aux questions suivantes, en citant la pièce qui donne la réponse
 | Question | Où chercher | Conséquence |
 |---|---|---|
 | Le maître d'ouvrage est-il un acheteur public (État, collectivité, établissement public, bailleur social soumis au Code de la commande publique…) ? | Acte d'engagement, avis de marché, en-tête du CCAP | Oui : marché public, Code de la commande publique ; juge administratif en cas de litige [À VÉRIFIER selon la nature du contrat] |
-| Le marché renvoie-t-il au CCAG Travaux ? Lequel ? | Article « pièces constitutives » du CCAP | Noter l'édition exacte (2021 ou antérieure). Le CCAG applicable dépend de la date de lancement de la consultation [À VÉRIFIER dans l'arrêté d'approbation] |
+| Le marché renvoie-t-il au CCAG Travaux ? Lequel ? | Article « pièces constitutives » du CCAP | Noter l'édition exacte. Le CCAG applicable dépend de la date de lancement de la consultation (arrêté du 30/03/2021, art. 3 : voir `references/ccag-travaux-2021/README.md`) |
 | Marché privé : le contrat renvoie-t-il à la NF P 03-001 ? Quelle version ? | Contrat, CCAP / CCP du marché privé | Sans renvoi, la norme ne s'applique pas ; le Code civil et le contrat seuls s'appliquent |
 | Le maître d'ouvrage privé est-il un particulier ? | Contrat | Règles protectrices du consommateur et contrats spéciaux possibles (CCMI, VEFA…) : signaler et ne pas traiter sans vérification |
 | Quel est l'ordre de priorité des pièces ? | Article dédié du CCAP ou de l'acte d'engagement | À appliquer en cas de contradiction entre pièces |
@@ -54,9 +54,11 @@ et le demander**. Ne pas présumer le cadre.
 ## Étape 2 : lire le CCAP (ou le cahier des clauses particulières)
 
 1. Chercher la **liste des dérogations** au document général. En marché
-   public, le CCAG prévoit que les dérogations soient récapitulées dans un
-   article du CCAP [À VÉRIFIER : article du CCAG qui l'impose]. Une dérogation
-   non récapitulée peut être contestée : le signaler, sans trancher.
+   public, le CCAG Travaux 2021 impose que les dérogations figurent au CCAP,
+   en précisant les articles auxquels elles dérogent, et que le dernier
+   article du CCAP en donne la liste récapitulative (CCAG Travaux 2021,
+   art. 1.2). Une dérogation non récapitulée peut être contestée : le
+   signaler, sans trancher.
 2. Lire la clause du CCAP qui traite le sujet (pénalités, délais, intempéries,
    réception, retenue de garantie, avance, révision des prix…). Les valeurs
    chiffrées (taux, plafonds, délais, seuils d'intempéries) viennent de là en
@@ -72,7 +74,9 @@ Ordre de recherche :
 
 1. `references/` à la racine du dépôt (textes officiels versionnés, un fichier
    par article, avec métadonnées). Voir `references/sources.md` de ce skill
-   pour la convention.
+   pour la convention. Disponible : `references/ccag-travaux-2021/`
+   (version consolidée ; lire son README pour la version applicable à un
+   marché donné et les articles modifiés depuis 2021).
 2. Légifrance, pour les textes officiels (CCAG, Code de la commande publique,
    Code civil), en relevant la version en vigueur à la **date pertinente**
    (date de lancement de la consultation pour le CCAG ; date des faits pour la

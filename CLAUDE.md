@@ -43,6 +43,9 @@ les documents de suivi de chantier, des modèles et des scripts qui les produise
   (`cr/`, `os/`, `situations/`, `reserves/`, `doe/`, `courriers/`)
 - `modeles/` : gabarits réutilisables (Word, Excel)
 - `scripts/` : outils Python (génération docx/xlsx/pdf, calculs de situations)
+- `references/` : textes officiels libres de droits, un fichier par article
+  (`ccag-travaux-2021/` : version consolidée, source DILA LEGI, Etalab 2.0).
+  Lire le README de chaque dossier pour la version applicable à un marché.
 
 ## Outils Python
 

@@ -20,7 +20,9 @@ pour le droit français.
 references/
   ccag-travaux-2021/
     README.md          # arrêté d'approbation, date JO, date d'application, URL
-    art-<n>.md         # un fichier par article
+    preambule.md
+    art-01.md          # un fichier par article, numéro sur deux chiffres
+    arrete/art-<n>.md  # articles du texte d'approbation
   code-commande-publique/
     <article>.md
 ```
@@ -39,6 +41,10 @@ consulte_le: JJ/MM/AAAA
 ---
 <texte exact de l'article>
 ```
+
+Les fichiers sont générés par `scripts/import_legi.py` à partir de la base
+DILA LEGI (outil Alexandria `firecrawl-france-legislation`), sans retouche
+du texte ; voir le README de chaque dossier pour la mise à jour.
 
 Ne verser dans `references/` que des textes officiels librement
 réutilisables. Les normes AFNOR peuvent faire l'objet de fiches de synthèse
