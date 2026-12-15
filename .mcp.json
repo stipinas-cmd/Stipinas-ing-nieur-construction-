@@ -47,6 +47,16 @@
         "rea-agents@7.1.0",
         "mcp"
       ]
+    },
+    "ruflo": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "ruflo@3.88.0",
+        "mcp",
+        "start"
+      ]
     }
   }
 }
