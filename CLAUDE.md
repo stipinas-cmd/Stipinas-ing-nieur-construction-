@@ -61,6 +61,9 @@ Bibliothèques installées automatiquement en session cloud (voir
 - `find-skills` : rechercher et installer des skills publics (skills.sh).
 - `thermique-batiment-fr` : U de paroi, Glaser, ponts thermiques, contrôle
   RE2020 / RT existant, VISA et suivi de chantier thermique.
+- `marches-travaux-fr` : méthode avant toute citation juridique (cadre
+  CCAG / NF P 03-001, puis CCAP et dérogations, puis texte de `references/`,
+  puis jurisprudence) et forme imposée des citations.
 - `stop-slop` (hardikpandya/stop-slop, MIT) : supprimer les tics d'écriture
   IA (formules creuses, contrastes artificiels, remplissage). Les règles de
   ce fichier priment : dans les écrits contractuels (OS, PV, mises en
