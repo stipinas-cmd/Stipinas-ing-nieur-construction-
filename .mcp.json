@@ -38,6 +38,15 @@
       "env": {
         "MEMORY_FILE_PATH": "${CLAUDE_PROJECT_DIR:-.}/chantiers/memoire.jsonl"
       }
+    },
+    "rea": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "rea-agents@7.1.0",
+        "mcp"
+      ]
     }
   }
 }

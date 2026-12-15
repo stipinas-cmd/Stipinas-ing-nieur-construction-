@@ -123,6 +123,24 @@ Bibliothèques installées automatiquement en session cloud (voir
     qui font foi ;
   - vérifier le contenu (`git diff chantiers/memoire.jsonl`) avant chaque
     commit.
+- `rea` (déclaré dans `.mcp.json`, `rea-agents` 7.1.0, projet
+  morluto/rea, MIT) : REA, « Reverse Engineer Anything ». 285 outils
+  d'analyse d'exécutables natifs (PE, ELF, Mach-O), d'applications
+  JavaScript/Electron, .NET et Android, de firmwares, de sites web et de
+  captures réseau. Usages MOE envisageables : comprendre le format d'export
+  d'un logiciel métier, inspecter un fichier de données inconnu, étudier le
+  fonctionnement d'un portail web. Règles :
+  - n'analyser que des logiciels ou fichiers dont on détient les droits ou
+    l'autorisation ; la décompilation est encadrée par le Code de la
+    propriété intellectuelle (interopérabilité) [À VÉRIFIER : article
+    L122-6-1 CPI] et par les licences des éditeurs ;
+  - jamais de contournement de licence, de protection ou d'authentification
+    (exclu aussi par le projet REA, voir son `DISCLAIMER.md`) ;
+  - certains outils exécutent du code (débogueurs gdb/rizin, Frida, adb
+    install) : relire chaque action avant de l'accepter ;
+  - l'analyse approfondie d'exécutables natifs demande Hopper, Ghidra ou IDA,
+    non installés en session cloud. Paquet d'environ 230 Mo téléchargé au
+    premier lancement de chaque session cloud.
 
 Playwright pour Python (`playwright==1.63.0` dans `requirements.txt`,
 version alignée sur le Chromium préinstallé du cloud) : captures et PDF de
