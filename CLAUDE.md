@@ -159,6 +159,12 @@ tels quels dans `.claude/agents/` : `Civil Engineer`, `Project Shepherd`,
 productions restent soumises aux règles de ce fichier (français, CCAG/NF P
 03-001, DTU, `[À VÉRIFIER]`).
 
+Sous-agent propre au projet : `bet-bim-batiment` (`.claude/agents/bet-bim-batiment.md`),
+bureau d'études BIM et bâtiment rédigé en français : analyse de plans,
+fiabilité F1-F5, registre H/A/Q, anomalies A-xx (reportables en fiches VISA),
+métrés, modélisation 3D N1-N4, livrables IFC/DXF/OBJ/glTF. Ne valide ni
+dimensionnement ni conformité réglementaire.
+
 S'y ajoutent les 72 sous-agents d'ECC, Everything Claude Code
 (affaan-m/everything-claude-code, commit `4adeee6`, MIT ; licence dans
 `.claude/skills/_licences/ecc-LICENSE`), copiés tels quels dans
