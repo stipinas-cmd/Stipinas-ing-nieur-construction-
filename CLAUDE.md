@@ -49,6 +49,7 @@ les documents de suivi de chantier, des modèles et des scripts qui les produise
 Bibliothèques installées automatiquement en session cloud (voir
 `requirements.txt` et `.claude/hooks/session-start.sh`) :
 `pandas`, `numpy`, `matplotlib` (graphiques), `openpyxl` (Excel), `python-docx` (Word), `reportlab` (PDF).
+Le même hook installe les CLI `firecrawl` et `freelm` (voir plus bas).
 
 ## Confidentialité et Git
 
@@ -171,6 +172,24 @@ Bibliothèques installées automatiquement en session cloud (voir
     document de `chantiers/` ;
   - quotas et conditions évoluent : vérifier sur le site du fournisseur
     avant tout usage (`[À VÉRIFIER]`) ; aucune clé API dans le dépôt.
+
+CLI `freelm` 0.7.2 (shihabshahrier/freelm, MIT ; installée par le hook de
+session, version figée) : client et point d'accès local compatible OpenAI
+qui appelle réellement des LLM gratuits (Gemini, Groq, OpenRouter,
+Cloudflare…) avec bascule automatique. Commandes : `freelm chat "…"`,
+`freelm doctor` (contrôle des clés), `freelm models`, `freelm serve`
+(`http://127.0.0.1:4000/v1`). Sans clé, il passe par des points d'accès
+publics (Kilo Gateway, OVHcloud) qui **peuvent enregistrer les prompts**.
+Règles :
+- **aucune pièce de marché, donnée personnelle ou document de `chantiers/`**
+  ne doit lui être envoyé : réservé aux essais et au développement de
+  `scripts/` sur des textes anodins ;
+- clés (`GEMINI_API_KEY`, `GROQ_API_KEY`…) uniquement en variables
+  d'environnement de la session, jamais dans le dépôt ni dans `.mcp.json` ;
+- ne pas lancer `freelm claude` ni `freelm codex`, qui font tourner Claude
+  Code ou Codex sur ces modèles gratuits ;
+- ne pas exposer `freelm serve` hors de `127.0.0.1` ; `--persist` écrit
+  dans `~/.cache/freelm/` (hors dépôt).
 
 Playwright pour Python (`playwright==1.63.0` dans `requirements.txt`,
 version alignée sur le Chromium préinstallé du cloud) : captures et PDF de

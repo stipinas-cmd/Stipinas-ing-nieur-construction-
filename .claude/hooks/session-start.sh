@@ -21,3 +21,8 @@ fi
 if ! command -v firecrawl >/dev/null 2>&1; then
   npm install -g --silent firecrawl-cli@latest || echo "firecrawl-cli : installation impossible" >&2
 fi
+
+# CLI freelm (API LLM gratuites, voir CLAUDE.md) : version figée
+if ! command -v freelm >/dev/null 2>&1 || [ "$(freelm --version 2>/dev/null)" != "freelm 0.7.2" ]; then
+  npm install -g --silent freelm@0.7.2 || echo "freelm : installation impossible" >&2
+fi
