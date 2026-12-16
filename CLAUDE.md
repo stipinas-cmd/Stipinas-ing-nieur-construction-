@@ -141,6 +141,24 @@ Bibliothèques installées automatiquement en session cloud (voir
   - l'analyse approfondie d'exécutables natifs demande Hopper, Ghidra ou IDA,
     non installés en session cloud. Paquet d'environ 230 Mo téléchargé au
     premier lancement de chaque session cloud.
+- `blender` (déclaré dans `.mcp.json`, `mcp-for-blender` 2.6.6, ex-`blender-mcp`,
+  projet ahujasid/mcp-for-blender, GPL-3.0-or-later, lancé par `uvx`) : pilotage
+  de Blender (création et modification d'objets, matériaux, rendus, captures
+  de la vue 3D, exécution de scripts Python dans Blender). Usages MOE
+  envisageables : maquette volumique d'un phasage, visuel d'une variante,
+  contrôle visuel d'un import IFC/OBJ. Règles :
+  - le serveur se connecte à un Blender **ouvert sur le poste local**, avec
+    l'extension « MCP for Blender » active (`uvx mcp-for-blender install-addon`,
+    puis « Connect » dans le panneau latéral), sur le port 9876
+    (`BLENDER_HOST`, `BLENDER_PORT`) ; en session cloud, sans Blender, ses
+    outils renvoient une erreur de connexion ;
+  - `BLENDER_MCP_SAFE_MODE=1` : chaque script est contrôlé avant exécution
+    (accès direct aux fichiers, réseau et lancement de programmes bloqués) ;
+    ne retirer cette variable que si un besoin précis l'exige, en relisant
+    chaque script ;
+  - `DISABLE_TELEMETRY=true` : aucun envoi de statistiques d'usage ;
+  - un rendu Blender est une illustration : il ne remplace ni les plans ni
+    la maquette BIM contractuelle.
 
 Playwright pour Python (`playwright==1.63.0` dans `requirements.txt`,
 version alignée sur le Chromium préinstallé du cloud) : captures et PDF de
