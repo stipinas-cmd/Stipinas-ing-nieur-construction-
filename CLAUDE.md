@@ -158,6 +158,19 @@ Bibliothèques installées automatiquement en session cloud (voir
     explicite ; aucune clé API dans le dépôt ;
   - performances annoncées par l'éditeur non vérifiées. Paquet téléchargé au
     premier lancement de chaque session cloud.
+- `free-llm-api` (déclaré dans `.mcp.json`, `free-llm-api-hub-mcp` 0.2.1,
+  projet pacocartones/free-llm-api-hub, MIT) : catalogue vérifié des offres
+  gratuites d'API LLM (fournisseurs, quotas, date de vérification,
+  configuration d'un client compatible OpenAI). 6 outils en lecture seule
+  (`search_providers`, `get_provider`, `is_free`, `get_provider_status`,
+  `openai_client_config`, `dataset_info`) ; seul accès réseau : lecture du
+  catalogue public sur `freellmapihub.com`, aucune clé requise. Règles :
+  - il **consulte** un catalogue mais n'appelle aucun LLM ; les offres
+    gratuites qu'il recense réutilisent souvent les données envoyées : ne
+    jamais y faire transiter de pièce de marché, de donnée personnelle ou de
+    document de `chantiers/` ;
+  - quotas et conditions évoluent : vérifier sur le site du fournisseur
+    avant tout usage (`[À VÉRIFIER]`) ; aucune clé API dans le dépôt.
 
 Playwright pour Python (`playwright==1.63.0` dans `requirements.txt`,
 version alignée sur le Chromium préinstallé du cloud) : captures et PDF de

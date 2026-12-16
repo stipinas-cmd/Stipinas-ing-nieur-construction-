@@ -57,6 +57,14 @@
         "mcp",
         "start"
       ]
+    },
+    "free-llm-api": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "free-llm-api-hub-mcp@0.2.1"
+      ]
     }
   }
 }
