@@ -17,3 +17,15 @@ Thumbs.db
 # Firecrawl (résultats de recherche / scraping)
 .firecrawl/
 .playwright-mcp/
+
+# Ruflo (serveur MCP) : données locales
+.claude-flow/
+.swarm/
+.hive-mind/
+
+# Ruflo local secrets and runtime data
+.env.local
+.env.*.local
+.claude-flow/data/
+.claude-flow/logs/
+.claude-flow/sessions/
