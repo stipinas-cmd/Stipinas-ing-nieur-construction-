@@ -22,3 +22,10 @@ Thumbs.db
 .claude-flow/
 .swarm/
 .hive-mind/
+
+# Ruflo local secrets and runtime data
+.env.local
+.env.*.local
+.claude-flow/data/
+.claude-flow/logs/
+.claude-flow/sessions/
